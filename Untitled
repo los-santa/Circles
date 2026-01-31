@@ -1,0 +1,14 @@
+# node / electron
+node_modules/
+dist/
+dist-electron/
+release/
+
+# env
+.env
+
+# macOS
+.DS_Store
+
+# editor
+.cursor/
